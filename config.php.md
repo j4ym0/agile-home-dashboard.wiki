@@ -1,7 +1,7 @@
 # Authentication
 
 ```
-public const SECURE_LOGIN = true;
+'SECURE_LOGIN' => true;
 ```
 Controls whether the dashboard requires login authentication
 
@@ -13,8 +13,8 @@ Set to false to disable the login requirement. Only use this if the site is acce
 
 # Database Configuration
 ```
-public const dbConfig = [
-    'db_type' => 'mysql', // sqlite or mysql
+'database' => array (
+    'type => 'mysql', // sqlite or mysql
 ```
 Specifies which database system to use (mysql or sqlite)
 
@@ -22,13 +22,16 @@ The application will use the corresponding configuration block below
 
 ## MySQL Configuration
 ```
-'mysql' => [
-    'host' => '192.168.0.2',
-    'dbname' => 'agile_dashboard',
-    'username' => 'agile_dashboard_user',
-    'password' => 'agile_dashboard_password',
-    'charset' => 'utf8mb4'
-],
+'database' => array (
+    'type' => 'mysql',
+    'mysql' => array (
+        'host' => '192.168.0.2',
+        'dbname' => 'agile_dashboard',
+        'username' => 'agile_dashboard_user',
+        'password' => 'agile_dashboard_password',
+        'charset' => 'utf8mb4'
+    ),
+),
 ```
 host: Database server IP/hostname
 
@@ -43,9 +46,12 @@ charset: Character encoding (utf8mb4 supports full Unicode including emoji)
 
 ## SQLite Configuration
 ```
-'sqlite' => [
-    'path' => '/database/database.sqlite' // or ':memory:' for in-memory DB
-]
+'database' => array (
+    'type' => 'sqlite',
+    'sqlite' => array (
+        'path' => '/database/database.sqlite'
+    ),
+),
 ```
 path: File path for the SQLite database file
 
@@ -58,19 +64,19 @@ path: File path for the SQLite database file
 # Session & Security Settings
 
 ```
-public const SESSION_NAME = 'AHD_SESSION';
+'SESSION_NAME' => 'AHD_SESSION',
 ```
 Custom name for the PHP session cookie (helps prevent session fixation attacks)
 
 ```
-public const SESSION_LIFETIME = 86400; // 24 hours
+'SESSION_LIFETIME' => 86400,
 ```
 How long a login session remains valid (in seconds)
 
 86400 sec = 24 hours
 
 ```
-public const TOKEN_LIFETIME = 2592000; // 30 days
+'TOKEN_LIFETIME' => 2592000,
 ```
 Lifetime for remembering the logged in user
 
@@ -81,19 +87,19 @@ Lifetime for remembering the logged in user
 # Cookie Settings
 
 ```
-public const COOKIE_PATH = '/';
+'COOKIE_PATH' => '/',
 ```
 The path on the server where cookies are available
 
 ```
-public const COOKIE_DOMAIN = ""; // Set to your domain
+'COOKIE_DOMAIN' => '',
 ```
 Domain that the cookie is available to (leave empty for current domain)
 
 For multiple subdomains: .yourdomain.com
 
 ```
-public const COOKIE_SECURE = false; // HTTPS only
+'COOKIE_SECURE' = false,
 ```
 true: Cookies only sent over HTTPS
 
@@ -102,7 +108,7 @@ false: Cookies sent over HTTP or HTTPS
 Should be false unless you are using the site on a local HTTPS webserver and not the container
 
 ```
-public const COOKIE_HTTPONLY = true;
+'COOKIE_HTTPONLY' = true,
 ```
 true: Cookies inaccessible to JavaScript (protects against XSS)
 
