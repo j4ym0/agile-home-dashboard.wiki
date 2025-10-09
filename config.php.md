@@ -1,3 +1,25 @@
+# Custom Config
+Custom configuration changes should be made in the file `/var/www/html/config.php` You can also change the config using environment variables e.g. `-e "SECURE_LOGIN=true"` or `-e "database.mysql.host=10.10.10.16"`
+
+### Example config.php file
+```
+<?php
+
+$CONFIG = array (
+    'SECURE_LOGIN' => true,
+    'database' => array (
+        'type' => 'mysql',
+        'mysql' => array (
+            'host' => '172.17.0.1',
+            'dbname' => 'agile_dashboard',
+            'username' => 'agile_dashboard_user',
+            'password' => 'agile_dashboard_password',
+            'charset' => 'utf8mb4'
+        )
+    )
+);
+```
+
 # Authentication
 
 ```
