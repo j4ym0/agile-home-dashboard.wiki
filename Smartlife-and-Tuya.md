@@ -23,5 +23,5 @@
 
 **Things to Note**
 
-* You may be asked to confirm your account type. select an individual Developer when asked.
-* You should not have to pay as we can use the free resources and 30,000 API calls and manage 50 devices.
+* You may be asked to confirm your account type. Select 'an individual Developer' when asked.
+* You should not have to pay as we can use the free resources, 30,000 API calls and manage 50 devices.
