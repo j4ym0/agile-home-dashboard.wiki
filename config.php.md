@@ -141,10 +141,10 @@ Should always be true for session cookies
 # Smartlife / Tuya
 
 ```
-  'TUYA_SUPPORTED_PRODUCTS' => [
-      'Smart Plug',
-      'Smart Switch'
-  ]
+'TUYA_SUPPORTED_PRODUCTS' => [
+    'Smart Plug',
+    'Smart Switch'
+]
 ```
 Filter the compatible devices linked in you Tuya account 
 
