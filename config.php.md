@@ -135,3 +135,29 @@ Should be false unless you are using the site on a local HTTPS webserver and not
 true: Cookies inaccessible to JavaScript (protects against XSS)
 
 Should always be true for session cookies
+
+
+
+# Smartlife / Tuya
+
+```
+  'TUYA_SUPPORTED_PRODUCTS' => [
+      'Smart Plug',
+      'Smart Switch'
+  ]
+```
+Filter the compatible devices linked in you Tuya account 
+
+Current supported devices are smart plugs and smart switched. If you have other devices like "Smart Light" or "Smart Thermostat", they will be ignored if not in this list.
+
+```
+'TUYA_PAGE_SIZE' => '50'
+```
+Limit the amount of data received from the Tuya API, lowering this value can cause extra API calls.
+
+Default Value is '50', this is the maximum amount of devices on the free account.
+
+```
+'TUYA_AUTO_REFRESH_INTERVAL' => 30
+```
+Time in seconds how often the devices on the Smartlife page are automatically refreshed. This can also be turned off on the page. More refreshes will add more API calls. but can be beneficial for the energy consumption graph.
