@@ -4,10 +4,10 @@
 
 1. Create an account at [auth.tuya.com/register](https://auth.tuya.com/register)
 2. Please read the Legal agreement and click 'Confirm and get started'
-3. at the top right make sure 'Central Europe Data Center' is selected from the drop down
+3. at the top right make sure 'Central Europe Data Centre' is selected from the drop down
 4. On the left click 'Cloud' then 'Project Management'
 5. You can skip the tutorial if you want and click 'Create Cloud Project'
-6. Enter A project name like 'Agile Dashboard', then for Industry select 'Smart Home', For Development Method Select 'Smart Home', Then for the Data center select 'Central Europe Data Center' and click 'Create'
+6. Enter A project name like 'Agile Dashboard', then for Industry select 'Smart Home', For Development Method Select 'Smart Home', Then for the Data centre select 'Central Europe Data Centre' and click 'Create'
 7. Make sure 'Iot Core' and 'Smart Home Basic Service' is in the right panel. This is usually the default. Click 'Authorize'
 8. Enter the 'Access ID/Client ID' and 'Access Secret/Client Secret' from the overview section into Setting section on the dashboard
 9. Select 'Devices' along the top
@@ -24,4 +24,4 @@
 **Things to Note**
 
 * You may be asked to confirm your account type. Select 'an individual Developer' when asked.
-* You should not have to pay as we can use the free resources, 30,000 API calls and manage 50 devices.
+* You should not have to pay as we can use the free resources, 26,000 API calls and manage 50 devices.
