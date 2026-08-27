@@ -1,5 +1,5 @@
 # Custom Config
-Custom configuration changes should be made in the file `/var/www/html/config.php` You can also change the config using environment variables e.g. `-e "SECURE_LOGIN=true"` or `-e "database.mysql.host=10.10.10.16"`
+Custom configuration changes should be made in the file `/var/www/html/config.php` You can also change the config using environment variables e.g. `-e "SECURE_LOGIN=true"` or `-e "database__mysql__host=10.10.10.16"`. dots are translated to double _ in environment variables
 
 ### Example config.php file
 ```
