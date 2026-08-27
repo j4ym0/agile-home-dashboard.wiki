@@ -1,5 +1,5 @@
 # Custom Config
-Custom configuration changes should be made in the file `/var/www/html/config.php` You can also change the config using environment variables e.g. `-e "SECURE_LOGIN=true"` or `-e "database__mysql__host=10.10.10.16"`. dots are translated to double _ in environment variables
+Custom configuration changes should be made in the file `/var/www/html/config.php` You can also change the config using environment variables e.g. `-e "SECURE_LOGIN=true"` or `-e "database__mysql__host=10.10.10.16"` (dots are translated to double _ in environment variables)
 
 ### Example config.php file
 ```
@@ -168,6 +168,6 @@ Time in seconds how often the devices on the Smartlife page are automatically re
 ```
 'LOG_LEVEL' => 'INFO'
 ```
-Choose between DEBUG, INFO, WARNING, ERROR, CRITICAL. This is mainly for the python background service and will log to the docker sdout
+Choose between DEBUG, INFO, WARNING, ERROR, CRITICAL. This is mainly for the python background service and will log to the docker sdout.
 
 Default Value is 'INFO'
