@@ -51,6 +51,7 @@ The application will use the corresponding configuration block below
         'dbname' => 'agile_dashboard',
         'username' => 'agile_dashboard_user',
         'password' => 'agile_dashboard_password',
+        'port' => 3306,
         'charset' => 'utf8mb4'
     ),
 ),
@@ -62,6 +63,8 @@ dbname: Name of your MySQL database
 username: Database user with access privileges
 
 password: Password for the database user
+
+port: mysql server port
 
 charset: Character encoding (utf8mb4 supports full Unicode including emoji)
 
@@ -161,3 +164,10 @@ Default Value is '50', this is the maximum amount of devices on the free account
 'TUYA_AUTO_REFRESH_INTERVAL' => 30
 ```
 Time in seconds how often the devices on the Smartlife page are automatically refreshed. This can also be turned off on the page. More refreshes will add more API calls. but can be beneficial for the energy consumption graph.
+
+```
+'LOG_LEVEL' => 'INFO'
+```
+Choose between DEBUG, INFO, WARNING, ERROR, CRITICAL. This is mainly for the python background service and will log to the docker sdout
+
+Default Value is 'INFO'
