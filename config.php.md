@@ -165,6 +165,8 @@ Default Value is '50', this is the maximum amount of devices on the free account
 ```
 Time in seconds how often the devices on the Smartlife page are automatically refreshed. This can also be turned off on the page. More refreshes will add more API calls. but can be beneficial for the energy consumption graph.
 
+# General
+
 ```
 'LOG_LEVEL' => 'INFO'
 ```
